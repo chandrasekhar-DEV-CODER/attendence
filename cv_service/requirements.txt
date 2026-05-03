@@ -1,0 +1,9 @@
+Flask
+Flask-Cors
+opencv-python
+numpy
+ultralytics
+deepface
+pymongo
+certifi
+python-dotenv
